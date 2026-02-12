@@ -8,7 +8,9 @@ If your only skill is writing code that AI can write, you are already replaceabl
 
 Write down your honest answers:
 
-    How have you used AI for coding so far?So far, I think I have improved on how I use AI for coding. Initially, I wouldn't call myself a good user as I was pratically copying and pasting the code solutions AI would give me, until I realized how it slowly affected my critical thinking. Now, I use AI To help me learn and figure something out. I ask it questions and guidance giving it some hints from my intitial solutions ot try outs. 
+    How have you used AI for coding so far?
+    
+    So far, I think I have improved on how I use AI for coding. Initially, I wouldn't call myself a good user as I was pratically copying and pasting the code solutions AI would give me, until I realized how it slowly affected my critical thinking. Now, I use AI To help me learn and figure something out. I ask it questions and guidance giving it some hints from my intitial solutions ot try outs. 
 
 
 Do you ask AI for solutions before trying yourself?
@@ -30,7 +32,7 @@ Identify your current pattern: Which learner are you now? Learner A:
 
 Write a brief paragraph: Where are you now, and where do you want to be?
 
-     Currently, I am someone who uses AI To amplify my learning. When I get stuck on finding a solution to a problem, I ask it questions providing insights on what I have done before, then I ask it for guidance on what to do to move forward. I think that's what it means to use AI To amplify your learning.
+     Currently, I am someone who uses AI to amplify my learning. When I get stuck on finding a solution to a problem, I ask it questions providing insights on what I have done before, then I ask it for guidance on what to do to move forward. I think that's what it means to use AI To amplify your learning.
 
 
 ## Part B: The Wrong Way vs. The Right Way
@@ -88,7 +90,11 @@ To understand why my solution works/doesn't
 
 To explore alternatives after I have a working solution
 
-[add your rules]
+To review my thinking, not replace it
+
+To clarify concepts I've already studied
+
+To stimulate code reviews and get feedback
 
 
 I will NOT use AI when:
@@ -99,7 +105,11 @@ I'm taking an assessment or test
 
 I need to build fundamentals
 
-[add your rules]
+I feel lazy and just want the answer fast
+
+The goal is to struggle and think deeply
+
+I can solve it with documentation or reasoning
 
 
 I know I'm using AI fairly when:
@@ -110,9 +120,11 @@ I could solve similar problems without AI
 
 I feel more confident in my abilities
 
-[add your rules]
+I rewrite solutions in my own words
 
-Sign and date this contract.
+I improve my original attempt, not replace it
+
+Chisom Nnamani | 11th February, 2026
 
 
 ## Part E: Real-World Scenario Analysis
@@ -164,4 +176,3 @@ My lowest-rated skils and 3 specific actions that I will take this week to impro
         - When my code fails, I will pause and predict what I expect each variable to contain before printing or stepping through it.
         - I will use print statements or a debugger to check values at key points instead of rewriting the code immediately.
         - I will keep a small list of bugs I encounter this week and write what caused them and how I fixed them.
-
